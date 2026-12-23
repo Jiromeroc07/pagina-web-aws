@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Tri | Selección de Ecuador</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Trebuchet MS", Verdana, sans-serif; background: #fffdf2; color: #0c1d4a; line-height: 1.6; }
+  header { background: #ffd100; padding: 64px 8%; border-bottom: 8px solid #0033a0; box-shadow: 0 8px 0 #d50032; }
+  h1 { font: 900 clamp(3rem, 12vw, 7rem)/1 "Arial Black", Impact, sans-serif; color: #0033a0; }
+  nav { background: #0c1d4a; padding: 14px 8%; margin-top: 8px; display: flex; flex-wrap: wrap; gap: 24px; position: sticky; top: 0; }
+  nav a { color: #fff; font-weight: bold; text-decoration: none; }
+  nav a:hover, nav a:focus { color: #ffd100; }
+  section { max-width: 900px; margin: auto; padding: 40px 24px; }
+  h2 { color: #0033a0; margin-bottom: 14px; border-bottom: 4px solid #ffd100; }
+  .tabla { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 10px; border-bottom: 1px solid #c9d0e3; }
+  th { background: #0033a0; color: #fff; }
+  details { padding: 12px 0; border-bottom: 1px solid #c9d0e3; }
+  summary { font-weight: bold; cursor: pointer; }
+  button { margin: 8px 8px 0 0; padding: 10px 16px; border: 2px solid #0033a0; background: #fff; color: #0033a0; font-weight: bold; cursor: pointer; }
+  button:hover, button:focus { background: #ffd100; }
+  #respuesta { margin-top: 12px; font-weight: bold; }
+  footer { background: #0c1d4a; color: #fff; text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>LA TRI</h1>
+    <p>Selección de fútbol del Ecuador</p>
+  </header>
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#mundial">Mundial 2026</a>
+    <a href="#figuras">Figuras</a>
+    <a href="#actualidad">Actualidad</a>
+    <a href="#trivia">Trivia</a>
+  </nav>
+  <section id="historia">
+    <h2>Ecuador en los Mundiales</h2>
+    <div class="tabla"><table>
+      <tr><th>Año</th><th>Sede</th><th>Llegó hasta</th></tr>
+      <tr><td>2002</td><td>Corea del Sur y Japón</td><td>Fase de grupos (primera participación)</td></tr>
+      <tr><td>2006</td><td>Alemania</td><td>Octavos de final</td></tr>
+      <tr><td>2014</td><td>Brasil</td><td>Fase de grupos</td></tr>
+      <tr><td>2022</td><td>Catar</td><td>Fase de grupos</td></tr>
+      <tr><td>2026</td><td>Estados Unidos, México y Canadá</td><td>Dieciseisavos de final</td></tr>
+    </table></div>
+  </section>
+  <section id="mundial">
+    <h2>Mundial 2026</h2>
+    <div class="tabla"><table>
+      <tr><th>Rival</th><th>Resultado de Ecuador</th></tr>
+      <tr><td>Costa de Marfil</td><td>Perdió 0-1</td></tr>
+      <tr><td>Curazao</td><td>Empató 0-0</td></tr>
+      <tr><td>Alemania</td><td>Ganó 2-1</td></tr>
+      <tr><td>México (dieciseisavos)</td><td>Perdió 0-2</td></tr>
+    </table></div>
+  </section>
+  <section id="figuras">
+    <h2>Figuras</h2>
+    <details open><summary>Enner Valencia</summary><p>Máximo goleador histórico de la selección. Se retiró de la Tri en 2026.</p></details>
+    <details><summary>Moisés Caicedo</summary><p>Mediocampista, referente de la generación actual.</p></details>
+    <details><summary>Piero Hincapié</summary><p>Defensor zurdo, puede jugar de central o lateral.</p></details>
+    <details><summary>Willian Pacho</summary><p>Defensor central.</p></details>
+  </section>
+  <section id="actualidad">
+    <h2>Nueva etapa</h2>
+    <p>En septiembre de 2026 el argentino Marcelo Gallardo asumió como director técnico, con la mira en el Mundial 2030.</p>
+  </section>
+  <section id="trivia">
+    <h2>Trivia</h2>
+    <p>¿En qué año jugó Ecuador su primer Mundial?</p>
+    <button onclick="responder(false)">1998</button>
+    <button onclick="responder(true)">2002</button>
+    <button onclick="responder(false)">2006</button>
+    <p id="respuesta" aria-live="polite"></p>
+  </section>
+  <footer>Proyecto de Nuevas Tecnologías e Innovación de SI</footer>
+  <script>
+    function responder(correcta) {
+      document.getElementById("respuesta").textContent =
+        correcta ? "¡Correcto! Fue en 2002." : "No es ese año. Intenta otra vez.";
+    }
+  </script>
+</body>
+</html>
